@@ -1,0 +1,57 @@
+{
+  "rep": {
+    "name": "Rep Name",
+    "email": "rep@infoblox.com",
+    "territory": "UK&I 9",
+    "sf_user_id": ""
+  },
+  "places": {
+    "team_site": "",
+    "portal_deck": ""
+  },
+  "accounts": [
+    {
+      "key": "acme",
+      "name": "ACME",
+      "mono": "AC",
+      "logo": "",
+      "id": "001XXXXXXXXXXXXXXX",
+      "tier": 1,
+      "group": "",
+      "partners": [
+        "COMPUTACENTER"
+      ],
+      "sharepoint": "",
+      "glean_project": ""
+    }
+  ],
+  "team": [
+    {
+      "name": "Rep Name",
+      "role": "Account executive (page owner)",
+      "access": "owner",
+      "email": "rep@infoblox.com"
+    }
+  ],
+  "partner_managers": {
+    "BT": "Kelly-Louise Viollet",
+    "CDW": "Kelly-Louise Viollet",
+    "NTT": "Kelly-Louise Viollet",
+    "TRUSTMARQUE": "Kelly-Louise Viollet",
+    "VIZST": "Kelly-Louise Viollet",
+    "SOFTCAT": "Amelia Hicks",
+    "COMPUTACENTER": "Amelia Hicks",
+    "WWT": "Amelia Hicks",
+    "KHIPU": "Amelia Hicks",
+    "AWS": "Cloud",
+    "AZURE": "Cloud",
+    "GCP": "Cloud"
+  },
+  "manager_order": [
+    "Kelly-Louise Viollet",
+    "Amelia Hicks",
+    "Cloud",
+    "Other partners"
+  ],
+  "import": null
+}
